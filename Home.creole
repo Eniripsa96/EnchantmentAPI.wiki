@@ -11,6 +11,7 @@
 | [[Fishing | Fishing]] | Include custom enchantments on items found by fishing |
 | [[Unenchantables | Unenchantables]] | Enchant normally non-enchantable items such as blade rods, sticks, food, or anything else you want |
 | [[Anvils | Anvils]] | Control what level anvils can merge enchantments up to and allow players to give items colored names |
+| [[EnchantmentPack | EnchantmentPack]] | A pre-built collection of 50 custom enchantments to get you started |
 
 == Guides ==
 * Coding Tutorial - to be created
