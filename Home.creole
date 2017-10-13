@@ -1,0 +1,16 @@
+== Links ==
+* Spigot Project - to be created
+* [[Bukkit Project | https://dev.bukkit.org/projects/enchantmentapi]]
+* JavaDocs - to be created
+
+== Main Features ==
+| [[Vanilla Enchantments | Vanilla Enchantments]] | Control various properties of vanilla enchantments including their max levels, changes to get, items you can get them on, etc. |
+| [[Custom Enchantments | Custom Enchantments]] | Tap into a simple API to code your own enchantments |
+| [[Skill Enchantments | Skill Enchantments]] | Create enchantments via configuration using skills from [[SkillAPI|https://www.spigotmc.org/resources/skillapi-premium.28029/]] |
+| [[Enchantability | Enchantability]] | Control the bonuses to enchanting each type of material has. Stick to the vanilla groups or make custom groups of items |
+| [[Fishing | Fishing]] | Include custom enchantments on items found by fishing |
+| [[Unenchantables | Unenchantables]] | Enchant normally non-enchantable items such as blade rods, sticks, food, or anything else you want |
+| [[Anvils | Anvils]] | Control what level anvils can merge enchantments up to and allow players to give items colored names |
+
+== Guides ==
+* Coding Tutorial - to be created
