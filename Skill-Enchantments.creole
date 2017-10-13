@@ -8,10 +8,9 @@ skill: <your_skill_name>
 }}}
 Just replace "<your_skill_name>" with whatever the name of your skill is. Once that is saved, start up the server and it should now exist within your server. Look back at the .yml file and it should now have all of the enchantment settings you can now customize.
 
-== Supported Triggers ==
-Enchantments currently only have partial support for triggers. Supported triggers are:
-* Cast
-* Initialize
-* Cleanup
-
-More triggers will be supported in the future.
+== Triggering Enchantments ==
+|= Trigger |= Activation 
+| Cast | Upon right click
+| Initialize | Upon equipping the item
+| Cleanup | Upon unequipping the item
+| Other | All other triggers happen normally
