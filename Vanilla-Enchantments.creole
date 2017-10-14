@@ -1,0 +1,15 @@
+== Overview ==
+EnchantmentAPI allows you to configure vanilla enchantments, changing how common they are, what levels they can reach, whether or not they can be obtained in enchantment tables, and more.
+
+== Available Settings ==
+|= Setting |= Description
+| natural-items | What items the enchantment can be obtained on
+| weight | How common the enchantment is
+| material-weights | How common the enchantment is on specific items
+| group |  Specifies a conflict group. Enchantments in the same group can't be obtained on the same item
+| table-enabled | Whether or not the enchantment is obtainable via enchantment tables
+| max-level | The maximum obtainable level of the enchantment from either anvils or enchantment tables
+| combine-cost | How many levels it costs to merge this enchantment onto another item
+| min-enchanting-level | The minimum modified enchantment level needed to receive this enchantment
+| enchant-level-scale-factor | Modified enchantment levels between each additional enchantment rank
+| enchant-level-buffer | How many levels after the max scaled amount until the enchantment is no longer obtainable
