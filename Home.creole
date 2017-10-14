@@ -31,4 +31,4 @@
 | EnchantmentAPI.enchant.vanilla.<enchant> | access to a given vanilla enchantment
 
 == Guides ==
-* Coding Tutorial - to be created
+* [[Coding Tutorial|Custom-Enchantments#creating-an-enchantment]]
