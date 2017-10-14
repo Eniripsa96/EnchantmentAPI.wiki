@@ -13,3 +13,4 @@ EnchantmentAPI allows you to configure vanilla enchantments, changing how common
 | min-enchanting-level | The minimum modified enchantment level needed to receive this enchantment
 | enchant-level-scale-factor | Modified enchantment levels between each additional enchantment rank
 | enchant-level-buffer | How many levels after the max scaled amount until the enchantment is no longer obtainable
+|____________________________
