@@ -13,5 +13,21 @@
 | [[Anvils | Anvils]] | Control what level anvils can merge enchantments up to and allow players to give items colored names |
 | [[EnchantmentPack | EnchantmentPack]] | A pre-built collection of 50 custom enchantments to get you started |
 
+== Commands ==
+|= Command |= Description
+| /enchants add <enchant> <level> | Adds the enchantment to your held item
+| /enchants book | Gives you a book and quill listing out all the custom enchantments with their descriptions
+| /enchants graph <material> <enchant> | Renders a graph of the probability of getting each level of the enchantment on the given item at enchantment levels 1 through 30
+| /enchants reload | Reloads the plugin
+| /enchants remove | Removes all enchantments from your held item
+
+== Permissions ==
+|= Permission |= Description
+| EnchantmentAPI.admin | access to the commands
+| EnchantmentAPI.enchant | access to all custom enchantments
+| EnchantmentAPI.enchant.<enchant> | access to a given enchantment
+| EnchantmentAPI.enchant.vanilla | access to all vanilla enchantments
+| EnchantmentAPI.enchant.vanilla.<enchant> | access to a given vanilla enchantment
+
 == Guides ==
 * Coding Tutorial - to be created
