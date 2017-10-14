@@ -1,7 +1,7 @@
 == Links ==
-* Spigot Project - to be created
+* [[Spigot Project | https://www.spigotmc.org/resources/enchantmentapi.48372/]]
 * [[Bukkit Project | https://dev.bukkit.org/projects/enchantmentapi]]
-* JavaDocs - to be created
+* [[JavaDocs|http://eniripsa96.github.io/EnchantmentAPI/javadoc/]]
 
 == Main Features ==
 | [[Vanilla Enchantments | Vanilla Enchantments]] | Control various properties of vanilla enchantments including their max levels, changes to get, items you can get them on, etc. |
