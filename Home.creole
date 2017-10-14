@@ -20,6 +20,7 @@
 | /enchants graph <material> <enchant> | Renders a graph of the probability of getting each level of the enchantment on the given item at enchantment levels 1 through 30
 | /enchants reload | Reloads the plugin
 | /enchants remove | Removes all enchantments from your held item
+|_________________________________________________
 
 == Permissions ==
 |= Permission |= Description
