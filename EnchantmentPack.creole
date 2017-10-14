@@ -1,0 +1,54 @@
+== Overview == 
+EnchantmentPack is an add-on that provides 50 enchantments to get you started. The enchantments can be seen below.
+
+== Enchantment List ==
+| Adrenaline | LEATHER_LEGGINGS \\ IRON_LEGGINGS \\ CHAINMAIL_LEGGINGS \\ GOLD_LEGGINGS \\ DIAMOND_LEGGINGS | 5 | Grants extra damage when hit
+| Angler | FISHING_ROD | 5 | Yields extra fish while fishing
+| Barrier Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that pushes enemies away
+| Berserking | DIAMOND_AXE \\ IRON_AXE \\ WOOD_AXE \\ GOLD_AXE \\ STONE_AXE | 5 | Grants bonus damage on attack
+| Blind | DIAMOND_PICKAXE \\ WOOD_PICKAXE \\ GOLD_PICKAXE \\ STONE_PICKAXE \\ IRON_PICKAXE | 5 | Blinds enemies on hit
+| Bomb Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that explodes when triggered
+| Brilliance | GOLD_HELMET \\ DIAMOND_HELMET \\ CHAINMAIL_HELMET \\ IRON_HELMET \\ LEATHER_HELMET | 5 | Blinds foes when hit
+| Cursed | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 5 | Applies wither to foes when hit
+| Dash | IRON_SWORD \\ WOOD_SWORD \\ DIAMOND_SWORD \\ GOLD_SWORD \\ STONE_SWORD | 5 | Dash forward dealing damage to all enemies
+| Demoralizing | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 5 | Lowers damage of enemies when hit
+| Distortion | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 5 | Grants invisibility on hit
+| Fervor | IRON_SWORD \\ WOOD_SWORD \\ DIAMOND_SWORD \\ GOLD_SWORD \\ STONE_SWORD | 5 | Grants bonus speed on hit
+| Fire Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that creates fire when triggered
+| Fireball | BLAZE_ROD | 10 | Launches a fireball
+| Forceful | DIAMOND_AXE \\ IRON_AXE \\ WOOD_AXE \\ GOLD_AXE \\ STONE_AXE | 6 | Damages and knocks away enemies on attack
+| Fried | FISHING_ROD | 1 | Catches cooked fish instead of raw ones
+| Frost | LEATHER_LEGGINGS \\ IRON_LEGGINGS \\ CHAINMAIL_LEGGINGS \\ GOLD_LEGGINGS \\ DIAMOND_LEGGINGS | 5 | Slows enemies when hit
+| Gears | CHAINMAIL_BOOTS \\ IRON_BOOTS \\ LEATHER_BOOTS \\ GOLD_BOOTS \\ DIAMOND_BOOTS | 2 | Passively grants movement speed bonus
+| Grapple | FISHING_ROD | 5 | Pulls you towards your hook when reeling in
+| Gravity | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 6 | Damages and pulls in enemies on attack
+| Heal | BLAZE_ROD | 5 | Heals yourself or a target ally
+| Ice Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Creates a trap that traps enemies
+| Jump | CHAINMAIL_BOOTS \\ IRON_BOOTS \\ LEATHER_BOOTS \\ GOLD_BOOTS \\ DIAMOND_BOOTS | 2 | Passively grants jump bonus
+| Knockup | IRON_SWORD \\ WOOD_SWORD \\ DIAMOND_SWORD \\ GOLD_SWORD \\ STONE_SWORD | 4 | Has a chance to knock the target into the air
+| Launch Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that launches an enemy up
+| Life | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 6 | Grants bonus health when equipped
+| Lifesteal | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 5 | Gain health on attack
+| Lightning | DIAMOND_AXE \\ IRON_AXE \\ WOOD_AXE \\ GOLD_AXE \\ STONE_AXE | 5 | Chance to strike lightning on hit
+| Lightning Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that strikes lightning
+| Lively | CHAINMAIL_BOOTS \\ IRON_BOOTS \\ LEATHER_BOOTS \\ GOLD_BOOTS \\ DIAMOND_BOOTS | 5 | Grants bonus speed when hit
+| Molten | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 5 | Burns enemies when hit
+| Night Vision | GOLD_HELMET \\ DIAMOND_HELMET \\ CHAINMAIL_HELMET \\ IRON_HELMET \\ LEATHER_HELMET | 2 | Passively grants night vision
+| Phantom | CHAINMAIL_BOOTS \\ IRON_BOOTS \\ LEATHER_BOOTS \\ GOLD_BOOTS \\ DIAMOND_BOOTS | 5 | Grants temporary invisibility when hit
+| Poison | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 5 | Poisons enemies on hit
+| Poison Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that poisons enemies
+| Pull | DIAMOND_PICKAXE \\ WOOD_PICKAXE \\ GOLD_PICKAXE \\ STONE_PICKAXE \\ IRON_PICKAXE | 5 | Pulls the target enemy closer
+| Rapid | BOW | 5 | Fire faster projectiles
+| Regenerative | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 3 | Restores health slowly over time
+| Rejuvinating | COOKED_BEEF \\ COOKED_RABBIT \\ FERMENTED_SPIDER_EYE \\ BAKED_POTATO \\ POTATO \\ ROTTEN_FLESH \\ COOKIE \\ GOLDEN_APPLE \\ COOKED_MUTTON \\ COOKED_CHICKEN \\ GOLDEN_CARROT \\ COOKED_FISH \\ CARROT \\ APPLE \\ BREAD \\ SPIDER_EYE | 5 | Heals you upon eating
+| Repulse | IRON_SWORD \\ WOOD_SWORD \\ DIAMOND_SWORD \\ GOLD_SWORD \\ STONE_SWORD | 5 | Pushes all enemies away
+| Shadow Shift | LEATHER_LEGGINGS \\ IRON_LEGGINGS \\ CHAINMAIL_LEGGINGS \\ GOLD_LEGGINGS \\ DIAMOND_LEGGINGS | 5 | Chance to blind enemies and teleport when hit
+| Slow | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 5 | Slows enemies on hit
+| Slow Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that slows enemies
+| Toss | DIAMOND_SWORD | 5 | Picks up and throws a target
+| Toxic | DIAMOND_CHESTPLATE \\ IRON_CHESTPLATE \\ LEATHER_CHESTPLATE \\ GOLD_CHESTPLATE \\ CHAINMAIL_CHESTPLATE | 5 | Poisons enemies when hit
+| Vortex | DIAMOND_PICKAXE \\ WOOD_PICKAXE \\ GOLD_PICKAXE \\ STONE_PICKAXE \\ IRON_PICKAXE | 5 | Pulls in all nearby enemies
+| Weakness | DIAMOND_AXE \\ IRON_AXE \\ WOOD_AXE \\ GOLD_AXE \\ STONE_AXE | 5 | Lowers enemies' damage on hit
+| Weakness Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that lowers the damage of enemies
+| Web Trap | DIAMOND_SPADE \\ IRON_SPADE \\ GOLD_SPADE \\ WOOD_SPADE \\ STONE_SPADE | 5 | Places a trap that spawns temporary webs
+| Wither | WOOD_HOE \\ IRON_HOE \\ GOLD_HOE \\ STONE_HOE \\ DIAMOND_HOE | 5 | Applies wither on hit
