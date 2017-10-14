@@ -1,6 +1,11 @@
 == Overview == 
 EnchantmentPack is an add-on that provides 50 enchantments to get you started. The enchantments can be seen below.
 
+== Links ==
+* Spigot Page - to be added
+* [[GitHub Source|https://github.com/Eniripsa96/EnchantmentPack]]
+* [[Bukkit Page|https://dev.bukkit.org/projects/enchantmentpack]]
+
 == Enchantment List ==
 | Adrenaline | LEATHER_LEGGINGS \\ IRON_LEGGINGS \\ CHAINMAIL_LEGGINGS \\ GOLD_LEGGINGS \\ DIAMOND_LEGGINGS | 5 | Grants extra damage when hit
 | Angler | FISHING_ROD | 5 | Yields extra fish while fishing
