@@ -2,7 +2,7 @@
 EnchantmentPack is an add-on that provides 50 enchantments to get you started. The enchantments can be seen below.
 
 == Links ==
-* Spigot Page - to be added
+* [[Spigot Page|https://www.spigotmc.org/resources/enchantmentpack.48373/]]
 * [[GitHub Source|https://github.com/Eniripsa96/EnchantmentPack]]
 * [[Bukkit Page|https://dev.bukkit.org/projects/enchantmentpack]]
 
